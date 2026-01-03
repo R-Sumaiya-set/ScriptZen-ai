@@ -1,0 +1,29 @@
+{
+  "name": "scriptzen-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend for ScriptZen AI - Generative AI Content Optimizer with SEO, engagement, and Sri Lankan localization",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "npx nodemon index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "ai",
+    "content-optimizer",
+    "seo",
+    "generative-ai",
+    "hono",
+    "node.js"
+  ],
+  "author": "Sumaiya",
+  "license": "ISC",
+  "dependencies": {
+    "@hono/node-server": "^1.19.7",
+    "@huggingface/inference": "^4.13.5",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "pg": "^8.16.3"
+  }
+}
